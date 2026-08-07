@@ -1,5 +1,7 @@
 # 📝 daily-weekly-report-skill
 
+[![skills.sh](https://skills.sh/b/ryunana/daily-weekly-report-skill)](https://skills.sh/ryunana/daily-weekly-report-skill)
+
 OpenClaw Skill — 日报/周报自动生成助手，支持自学习风格、最终版归档、昨日计划追踪。
 
 ## ✨ 特性
